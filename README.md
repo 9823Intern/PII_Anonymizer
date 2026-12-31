@@ -8,7 +8,7 @@ A comprehensive, secure solution for anonymizing and deanonymizing Personally Id
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/PII_Anonymizer.git
+git clone https://github.com/9823Intern/PII_Anonymizer.git
 cd PII_Anonymizer
 
 # Install dependencies
@@ -70,7 +70,7 @@ Open your browser to `http://localhost:5000` and start anonymizing documents!
 The startup script will automatically check and install dependencies:
 
 ```bash
-git clone https://github.com/yourusername/PII_Anonymizer.git
+git clone https://github.com/9823Intern/PII_Anonymizer.git
 cd PII_Anonymizer
 python start_frontend.py
 ```
@@ -79,7 +79,7 @@ python start_frontend.py
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/PII_Anonymizer.git
+git clone https://github.com/9823Intern/PII_Anonymizer.git
 cd PII_Anonymizer
 
 # Create virtual environment (recommended)
@@ -101,7 +101,7 @@ ollama pull llama3.2:3b
 For development or customization:
 
 ```bash
-git clone https://github.com/yourusername/PII_Anonymizer.git
+git clone https://github.com/9823Intern/PII_Anonymizer.git
 cd PII_Anonymizer
 
 # Install in development mode
@@ -563,9 +563,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/PII_Anonymizer/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/PII_Anonymizer/discussions)
-- **Documentation**: [Wiki](https://github.com/yourusername/PII_Anonymizer/wiki)
+- **Issues**: [GitHub Issues](https://github.com/9823Intern/PII_Anonymizer/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/9823Intern/PII_Anonymizer/discussions)
+- **Documentation**: [Wiki](https://github.com/9823Intern/PII_Anonymizer/wiki)
 
 ---
 
